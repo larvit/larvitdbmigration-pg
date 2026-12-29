@@ -42,7 +42,7 @@
     "@types/tape": "4.13.4",
     "@types/uuid": "8.3.0",
     "coveralls": "3.1.1",
-    "dotenv": "8.6.0",
+    "dotenv": "18.0.10",
     "larvitdb-pg": "1.0.6",
     "nyc": "15.1.0",
     "tap-spec": "5.0.0",
